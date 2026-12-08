@@ -1,0 +1,8 @@
+{
+    "user": {
+        "username": "test0@example.com",
+        "password": "testingU@0",
+        "genre": ["28", "18", "35"],
+        "favorite": ["TEST"] 
+    }
+}
