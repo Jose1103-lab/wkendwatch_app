@@ -1,7 +1,3 @@
-// import {  } from './utils.mjs'
+import { headerFooterLoader } from './utils.mjs'
 
-document.querySelector('#app').innerHTML = `
-<section> </section>
-`
-
-setupCounter(document.querySelector('#counter'))
+headerFooterLoader()

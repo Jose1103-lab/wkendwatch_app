@@ -1,15 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Caveat:wght@400..700&family=Cinzel:wght@400..900&family=Pacifico&family=Xmind:ital,wght@0,100..900;1,100..900&display=swap');
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  /* main */
+  --deep-space-blue: #001d2c;
+  /* Accent */
+  --molten-lava: #780000;
+  --brick-red: #c1121f;
+  --papaya-whip: #fdf0d5;
+  --steel-blue: #669bbc;
+  --summer-fun: #ffb703;
+  --space-dark: #000422;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -50,10 +50,6 @@
   }
 }
 
-body {
-  margin: 0;
-}
-
 h1,
 h2 {
   font-family: var(--heading);
@@ -65,20 +61,113 @@ h1 {
   font-size: 56px;
   letter-spacing: -1.68px;
   margin: 32px 0;
+
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
   }
 }
+
 h2 {
   font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
+
   @media (max-width: 1024px) {
     font-size: 20px;
   }
 }
+
 p {
   margin: 0;
+}
+
+
+header {
+  background-color: var(--space-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+
+  img {
+    padding-left: 20px;
+    height: 80px;
+  }
+
+  button {
+    margin: 10px;
+    width: 80px;
+    height: 40px;
+    background-color: var(--brick-red);
+    border: none;
+    border-radius: 5px;
+  }
+
+  #menu-cont {
+    display: flex;
+
+    ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+      flex-flow: row nowrap;
+
+      li {
+        margin: 0 10px;
+      }
+
+      li a {
+        color: var(--summer-fun);
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+body {
+  background-color: var(--deep-space-blue);
+  margin: 0;
+
+}
+
+#hero {
+  position: relative;
+
+  picture > img {
+    position: relative;
+    width: 100%;
+    height:35rem;
+    object-fit:cover;
+  }
+
+  #hero-text{
+    backdrop-filter: blur(5px);
+    width: 100%;
+    position: absolute;
+    top: calc(50% - 60px);
+    text-align: center;
+  }
+}
+
+footer {
+  background-color: var(--bg);
+  text-align: center;
+
+  #flogo {
+    height: 10rem;
+    width: auto;
+  }
+
+  #footer-cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .soc-m-sect>a {
+    margin: 5px;
+  }
 }
