@@ -1,4 +1,8 @@
 import { headerFooterLoader } from './utils.mjs'
-// import {  } from './dataManagement.mjs'
 
 headerFooterLoader()
+
+const titlesView = document.querySelector("#billboard").addEventListener('click', () => {
+    document.location.href = "../pages/title.html"
+});
+
